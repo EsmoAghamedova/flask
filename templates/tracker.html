@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="shortcut icon"
+      href="../static/img/leaf.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="../static/style/home.css" />
+
+    <title>CalmSpace - Tracker</title>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">
+        <img src="../static/img/leaf.png" alt="logo" width="45" height="45" />
+        <h1>CalmSpace</h1>
+      </div>
+
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/tracker">Tracker</a>
+        <a href="/tips">Tips</a>
+      </nav>
+
+      <nav class="auth-buttons">
+        <a href="/signup" class="signup-btn">Sign Up</a>
+        <a href="/login" class="login-btn">Log In</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero container text-center">
+      <h2>Track Your Mood & Goals 🌿</h2>
+      <p>
+        Keep track of your daily mood, goals, and habits in one clean, peaceful
+        space.
+      </p>
+      <a href="#tracker-cards" class="start-btn">Start Tracking</a>
+    </section>
+
+    <!-- TRACKER CARDS -->
+    <section class="container mt-5" id="tracker-cards">
+      <div class="row g-4 cards-row">
+        <!-- Mood Tracker -->
+        <div class="col-md-4 d-flex">
+          <div class="card glass-card text-center p-4 flex-fill card-eq">
+            <h3>🌞 Mood Tracker</h3>
+            <p>Log your daily mood and notice patterns over time.</p>
+            <a href="#" class="start-btn mt-2">Log Mood</a>
+          </div>
+        </div>
+
+        <!-- Daily Goals -->
+        <div class="col-md-4 d-flex">
+          <div class="card glass-card text-center p-4 flex-fill card-eq">
+            <h3>📝 Daily Goals</h3>
+            <p>Set your top 3 tasks and mark them as done.</p>
+            <a href="#" class="start-btn mt-2">Add Goal</a>
+          </div>
+        </div>
+
+        <!-- Habit Tracker -->
+        <div class="col-md-4 d-flex">
+          <div class="card glass-card text-center p-4 flex-fill card-eq">
+            <h3>💡 Habit Tracker</h3>
+            <p>Track your habits and see your progress over time.</p>
+            <a href="#" class="start-btn mt-2">Track Habit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPTIONAL: progress graphs / calendar later -->
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-logo">
+          <h2>CalmSpace</h2>
+          <p>Your daily calm companion 🌿</p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/tracker">Tracker</a></li>
+            <li><a href="/tips">Tips</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact</h3>
+          <p>Email: support@calmspace.com</p>
+        </div>
+      </div>
+
+      <p class="footer-copy">© 2025 CalmSpace — All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
